@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "Uveitis Triad Pure-C++17 Study Suite: GATE-GUI Cutover, MC32 Consensus Driver & Zero-PII PDF Builder"
+message: "If you use this software or the associated study artifacts, please cite them using the metadata below."
+type: software
+license: Apache-2.0
+version: "3.0.0-uveitis-triad"
+date-released: "2026-12-03"
+repository-code: "https://github.com/bespokeontology/uveitis-triad-study"
+authors:
+  - name: "bespoke ontology"
+  - name: "Google Gemini"
+keywords:
+  - ocular-immunology
+  - uveitis
+  - gse178833
+  - zenodo-20783773
+  - lingsante
+  - medgemma-2
+  - gemma4
+  - arc-state
+  - cellgemma
+  - kolmogorov
+  - cpp17
+  - zero-pii

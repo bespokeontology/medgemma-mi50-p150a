@@ -1,0 +1,26 @@
+bespoke ontology (`the kitchen`) — Ocular-Immunology Uveitis Triad Pure-C++17 Study, GATE-GUI Cutover, Session Scrubber & 4-Page PDF Suite
+Copyright 2026 bespoke ontology (`the kitchen`)
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+
+Co-Authors & Engineering Attribution:
+- bespoke ontology (`the kitchen`)
+- Google DeepMind / Gemini (`Gemini Carbon` & `Gemini Neon`) and Antigravity
+
+Upstream Model, Dataset & Specification Attribution (Apache-2.0 Section 4(b) Notice):
+- inclusionAI/LingSante-3.1-air-VL (MIT License, InclusionAI): 124.85B MoE + 27L ViT multimodal architecture.
+- google/medgemma-2-26b-a4b-it, google/medgemma-2-e4b-it, and google/cellgemma-e4b (Google LLC / Health AI Developer Foundations): Gemma 4 MoE/PLE multimodal clinical (Gemma4VisionModel) and single-cell architectures.
+- arcinstitute/SE-600M, ST-SE-Parse, and ST-SE-Tahoe (Arc Institute): continuous single-cell perturbation models (weights executed unmodified from upstream checkpoints; not redistributed here).
+- baidu/Unlimited-SVG (Baidu): pure-vector SVG synthesis frontend.
+- GEO GSE178833 & Zenodo 20783773: public anterior uveitis single-cell ocular-immunology cohorts.
+- Modifications: Pure-C++17 SSE4.2 CRC32C MG2KVBLK .kvblk cutover verifier, dual-entry uid=0/gid=0 0-extra-byte Zero-PII session ZIP scrubber, :3081 DeepSeek Harness GATE-GUI campaign (Rev 3.0) & MC32 consensus driver, :8054 pure-vector SVG plate SSIM verifier, and scrubbed 4-page PDF monograph builder.

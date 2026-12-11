@@ -1,0 +1,101 @@
+{
+  "audit_metadata": {
+    "stage": "10C",
+    "version": "1.0.6",
+    "scope": "Multidisciplinary Systems Audit",
+    "timestamp": "2026-12-11T00:00:00Z"
+  },
+  "purinergic_collapse_verification": {
+    "primary_cohorts": [
+      {
+        "name": "Oligo-JIA (GSE160097)",
+        "cell_count": 225113,
+        "treg_subcohort": "Treg_SF",
+        "n": 17425,
+        "measured_means": {
+          "ENTPD1": 0.345946,
+          "NT5E": 0.004811,
+          "ADORA2A": 0.144580,
+          "GRK2": 0.154007
+        }
+      },
+      {
+        "name": "AS + Healthy CITE-seq (GSE194315)",
+        "cell_count": 104395,
+        "tregs": "AXI Treg vs Healthy Treg (n=1,325)",
+        "entpd1_reduction": -2.67,
+        "entpd1_reference": "Healthy Treg",
+        "ador2a_status": "0.000000",
+        "grk2_value": 0.310604,
+        "post_transcription_contrast": "CD39 surface ADT+ flow cytometry masks underlying transcriptional ENTPD1 arrest (-10.02x vs Oligo-JIA)"
+      },
+      {
+        "name": "Anterior Uveitis (GSE178833)",
+        "cell_count": 12304,
+        "comparison": "HLA-B27+ vs HLA-B27-",
+        "entpd1_relative": "8.05x lower vs SDY1777",
+        "nt5e": "0.000000",
+        "g_ecto": "0.000000",
+        "grk2": "0.132734"
+      }
+    ],
+    "mechanistic_summary": "Consistent evidence of purinergic collapse with a transcript-to-protein disconnect: transcriptional ENTPD1 arrest is significant across cohorts, while GRK2 elevation remains constant, potentially facilitating the phosphorylation of ADORA2A Ser335 (ETD@10=4.91) despite zero transcriptional ADORA2A signal in AXI Tregs."
+  },
+  "kinase_switch_audit": {
+    "validated_switches": [
+      {
+        "target": "MAP3K7 S417 -> STK38",
+        "etd10": 3.49,
+        "trust": "Very High"
+      },
+      {
+        "target": "STAT3 S727 -> MAPK1/3/13",
+        "etd10": 3.28,
+        "trust": "Very High"
+      },
+      {
+        "target": "RIPK1 S320 -> RIPK1/MAPKAPK2",
+        "etd10": 2.81,
+        "trust": "Very High"
+      },
+      {
+        "target": "ATG16L1 S278 -> NEK2/IKBKB",
+        "etd10": 2.77,
+        "trust": "Very High"
+      }
+    ],
+    "abstentions": [
+      {
+        "target": "RIPK1 S166",
+        "reason": "Very Low ETD@10=1.22"
+      },
+      {
+        "target": "JAK1 -> STAT3 Y705",
+        "reason": "OUT_OF_SCOPE_TYROSINE_V1"
+      }
+    ]
+  },
+  "clinical_pharmacology_audit": {
+    "drug": "IV Golimumab",
+    "regulatory_id": "FDA BLA 125433",
+    "trough_benchmark": {
+      "value": "1.50 ug/mL",
+      "factor": "2.03x relative to AS Week-8 mean (0.74 ug/mL)"
+    },
+    "clearance": "Approximately 9% population-PK clearance delta",
+    "washout_dynamics": {
+      "mtx_pg_half_life": "3.1 weeks intracellular (per PMC8450605)",
+      "percent_remaining": {
+        "week_plus_4": "40.9%",
+        "week_plus_8": "16.7%"
+      }
+    },
+    "risks": "Avoids biologic spacing immunogenicity hazard per PMC12467712 by maintaining Q8W IV occupancy",
+    "caveats": "Includes HLA-DQA1*05 considerations and non-device research boundary limits"
+  },
+  "validation_checks": {
+    "zero_pii": true,
+    "generic_inn_use": true,
+    "host_path_exclusion": true
+  }
+}
