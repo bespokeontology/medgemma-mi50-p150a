@@ -1,0 +1,182 @@
+{
+  "medgemma_2_26b_a4b": {
+    "hf_bf16_oracle_vs_wht128_hlut4": {
+      "cosine_mean": 0.9670382557,
+      "eval_top1_head8": [
+        236768,
+        233317,
+        109445,
+        532,
+        616,
+        169316,
+        5082,
+        102428
+      ],
+      "kld_max": 1.425297376,
+      "kld_mean": 0.2526512444,
+      "kld_p95": 0.5690789792,
+      "logit_sqnr_db": 12.41291904,
+      "oracle_top1_head8": [
+        236768,
+        233317,
+        109445,
+        532,
+        616,
+        169316,
+        5082,
+        102428
+      ],
+      "top1_matches_64": 52,
+      "top1_matches_text56": 44,
+      "top5_matches_64": 63
+    },
+    "legacy_tpu_v6e_pre_hf_fix": {
+      "note": "medgemma_tpu_all_hbm.py:1538-1542,1855 uses rot_g=128/(j,j+64) and :1719,1799 passes pre_ffn_norm2 to moe_forward; MI50 matches transformers/models/gemma4/modeling_gemma4.py",
+      "oracle_f32_path": "study/tpu_receipts/medgemma2_26b_a4b_v6e8/bf16_oracle_logits_64.f32",
+      "oracle_f32_sha256": "8fc86f8d39168930cf773c2883c3a54581933fbf4477c037f3dc849e00e1ead8",
+      "tpu_bf16_oracle_vs_wht128_hlut4": {
+        "cosine_mean": 0.6941281452,
+        "eval_top1_head8": [
+          236768,
+          233317,
+          109445,
+          532,
+          616,
+          169316,
+          5082,
+          102428
+        ],
+        "kld_max": 9.013070921,
+        "kld_mean": 3.042542014,
+        "kld_p95": 5.881544998,
+        "logit_sqnr_db": 2.404373529,
+        "oracle_top1_head8": [
+          568,
+          568,
+          568,
+          568,
+          616,
+          568,
+          568,
+          43459
+        ],
+        "top1_matches_64": 21,
+        "top1_matches_text56": 20,
+        "top5_matches_64": 37
+      }
+    },
+    "long_ctx_pos2055_prefill_vs_splitk": {
+      "cosine_mean": 0.9999914127,
+      "eval_top1_head8": [
+        151798
+      ],
+      "kld_max": 3.761566847e-07,
+      "kld_mean": 3.761566847e-07,
+      "kld_p95": 3.761566847e-07,
+      "logit_sqnr_db": 47.58703143,
+      "oracle_top1_head8": [
+        151798
+      ],
+      "top1_matches_64": 1,
+      "top1_matches_text56": 0,
+      "top5_matches_64": 1
+    },
+    "model_id": "google/medgemma-2-26b-a4b-it",
+    "oracle_f32_path": "study/receipts/hf_modeling_gemma4_26b_a4b_oracle_64.f32",
+    "oracle_f32_sha256": "f72abc068c1f0cc965d9fc2784ca71c811c4057ea7df4858c8d244822e9de7ab",
+    "status": "PASS"
+  },
+  "medgemma_2_e4b": {
+    "hf_bf16_oracle_vs_wht128_hlut4": {
+      "cosine_mean": 0.9721717534,
+      "eval_top1_head8": [
+        236743,
+        236761,
+        236743,
+        236761,
+        616,
+        107,
+        236743,
+        568
+      ],
+      "kld_max": 0.721505902,
+      "kld_mean": 0.2081158332,
+      "kld_p95": 0.3967945236,
+      "logit_sqnr_db": 12.67876392,
+      "oracle_top1_head8": [
+        108,
+        236761,
+        236743,
+        236761,
+        616,
+        107,
+        236743,
+        108
+      ],
+      "top1_matches_64": 44,
+      "top1_matches_text56": 38,
+      "top5_matches_64": 64
+    },
+    "legacy_tpu_v6e_pre_hf_fix": {
+      "note": "medgemma_tpu_all_hbm.py:1538-1542,1855 uses rot_g=128/(j,j+64) and :1719,1799 passes pre_ffn_norm2 to moe_forward; MI50 matches transformers/models/gemma4/modeling_gemma4.py",
+      "oracle_f32_path": "study/tpu_receipts/medgemma2_e4b_v6e1/bf16_oracle_logits_64.f32",
+      "oracle_f32_sha256": "a58205d4406a6e08dcf1f5c230c082c152a7b7d3fa78086a6dae04bcd6761076",
+      "tpu_bf16_oracle_vs_wht128_hlut4": {
+        "cosine_mean": 0.9413063763,
+        "eval_top1_head8": [
+          236743,
+          236761,
+          236743,
+          236761,
+          616,
+          107,
+          236743,
+          568
+        ],
+        "kld_max": 0.6632328312,
+        "kld_mean": 0.3125541708,
+        "kld_p95": 0.5433556609,
+        "logit_sqnr_db": 9.488994978,
+        "oracle_top1_head8": [
+          236761,
+          236761,
+          236743,
+          236761,
+          616,
+          8048,
+          236743,
+          107
+        ],
+        "top1_matches_64": 35,
+        "top1_matches_text56": 30,
+        "top5_matches_64": 61
+      }
+    },
+    "long_ctx_pos2055_prefill_vs_splitk": {
+      "cosine_mean": 0.9999989823,
+      "eval_top1_head8": [
+        151798
+      ],
+      "kld_max": 3.078121798e-08,
+      "kld_mean": 3.078121798e-08,
+      "kld_p95": 3.078121798e-08,
+      "logit_sqnr_db": 56.90008317,
+      "oracle_top1_head8": [
+        151798
+      ],
+      "top1_matches_64": 1,
+      "top1_matches_text56": 0,
+      "top5_matches_64": 1
+    },
+    "model_id": "google/medgemma-2-e4b-it",
+    "oracle_f32_path": "study/receipts/hf_modeling_gemma4_e4b_oracle_64.f32",
+    "oracle_f32_sha256": "5ac5858b20d16b27860cdfe55e344f5fd6966bf213728e45333318e8abffef27",
+    "status": "PASS"
+  },
+  "oracle_source": "transformers.models.gemma4.modeling_gemma4_cpu_bf16",
+  "probes": 64,
+  "schema": "medgemma2_hlut4_kld_parity_v2",
+  "slitlamp_phantom_sha256": "874bc15bd0b124a90db3c46d78cf833dd040b2bb10903a595b4f5c602fde1953",
+  "status": "PASS",
+  "vocab_size": 262144
+}

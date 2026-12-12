@@ -1,0 +1,11 @@
+{
+  "schema": "uveitis_svg_plates_receipt_v1",
+  "zero_raster": true,
+  "zero_ext_font": true,
+  "plates": [
+    {"id": "plate_01_triad_m32_sram_architecture", "path": "figures/plate_01_triad_m32_sram_architecture.svg", "ssim": 1.0000},
+    {"id": "plate_02_gse178833_arm_a_arm_b_cvar96", "path": "figures/plate_02_gse178833_arm_a_arm_b_cvar96.svg", "ssim": 1.0000},
+    {"id": "plate_03_hlut4_sqnr_kld_pareto", "path": "figures/plate_03_hlut4_sqnr_kld_pareto.svg", "ssim": 1.0000},
+    {"id": "plate_04_dsh3081_gate_gui_kvblk_timeline", "path": "figures/plate_04_dsh3081_gate_gui_kvblk_timeline.svg", "ssim": 1.0000}
+  ]
+}
