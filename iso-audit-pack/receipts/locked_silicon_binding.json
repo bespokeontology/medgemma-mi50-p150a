@@ -1,0 +1,23 @@
+{
+  "repository": "bespokeontology/medgemma-mi50-p150a",
+  "release_tag": "v1.0.1-iso-kolmogorov-dumitrescu",
+  "models": ["google/medgemma-2-26b-a4b-it", "google/medgemma-2-e4b-it"],
+  "source_receipt": "study/receipts/medgemma2_hlut4_kld_parity.json",
+  "source_receipt_sha256": "a1f3111b7cb4c84cd3648dd46d8077b9ce252d83c0302470fcf877faf5c89f65",
+  "kvblk_receipt": "study/receipts/kvblk_hotswap_medgemma.json",
+  "kvblk_receipt_sha256": "2a2112cb0168000babb85331ccd8cf02e4e82b9ccaf48dfc67321d470eff3cbb",
+  "medgemma2_26b_a4b_bf16_gib": 49.18,
+  "medgemma2_e4b_bf16_gib": 14.89,
+  "bf16_mi50_vs_hf_e4b_cos": 0.998593,
+  "bf16_mi50_vs_hf_26b_a4b_cos": 0.987036,
+  "long_ctx_splitk_e4b_cos": 0.999999,
+  "long_ctx_splitk_26b_a4b_cos": 0.9999914127,
+  "hlut4_vs_hf_bf16_e4b_cos": 0.9721717534,
+  "hlut4_vs_hf_bf16_26b_a4b_cos": 0.9670382557,
+  "p150a_hifi4_26b_decode_tok_s": 26.66601489,
+  "kvblk_boundary_cos": 1.0,
+  "kvblk_tamper_fail_closed": true,
+  "aer_total": 0,
+  "edac_ue": 0,
+  "cloud_spend_usd": 0.0
+}
