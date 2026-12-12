@@ -1,0 +1,18 @@
+{
+  "aer_total": 0,
+  "compactions": 0,
+  "edac_ue": 0,
+  "model": "medgemma-2-26b-a4b-bf16",
+  "pressure_tokens": 16005,
+  "reasoning_bytes": 7455,
+  "reasoning_effort": "high",
+  "schema": "phase1_cot_study_a2_medgemma_v1",
+  "session_id": "session-f4db070e-f192-49fd-a734-c447cc84ca80",
+  "text_bytes": 4920,
+  "tool_calls_count": 1,
+  "tool_results_count": 1,
+  "valid_tool_json": 1,
+  "wall_ms": 490381.6948,
+  "zip_bytes": 1493356,
+  "zip_file": "dsh-session-f4db070e-f192-49fd-a734-c447cc84ca80-medgemma-study-a-part2-sanitized.zip"
+}

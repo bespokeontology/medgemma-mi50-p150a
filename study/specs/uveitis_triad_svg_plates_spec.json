@@ -1,0 +1,264 @@
+{
+  "schema_version": "3.0.0",
+  "document_control_id": "QMS-UVEITIS-TRIAD-OPS-001",
+  "revision": "3.0",
+  "station": "U5",
+  "renderer_daemon": {
+    "name": "unlimited_svg_fe",
+    "http_post_url": "http://127.0.0.1:8054/v1/render_svg",
+    "silicon_backend": "MI50_HBM2_plus_2x_Blackhole_P150A_L1_SRAM",
+    "release_reference": "https://github.com/bespokeontology/unlimited-svg-mi50-p150a",
+    "hard_gates": {
+      "plate_count": 4,
+      "min_structural_ssim": 0.95,
+      "forbid_embedded_raster_image_tags": true,
+      "forbid_external_font_urls": true,
+      "png_export_allowed_chunks_only": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "zero_pii_verified": true
+    }
+  },
+  "plates": [
+    {
+      "plate_id": 1,
+      "filename": "plate_01_triad_m32_sram_architecture.svg",
+      "monograph_page": 1,
+      "viewbox": "0 0 1200 760",
+      "palette": {
+        "background": "#F8FAFC",
+        "primary_navy": "#12213D",
+        "accent_teal": "#1F8F9E",
+        "accent_slate": "#3B66B8",
+        "text_ink": "#1E293B"
+      },
+      "title": "3-Silicon M=32 Shared-Prefix Split-KV and On-Chip SRAM Hierarchy",
+      "panels": [
+        {
+          "id": "A",
+          "heading": "Tensix [32, 2560] Full-Tile Fill and Two-Pass Online Softmax",
+          "metrics": {
+            "tensix_tile_shape": "32x32",
+            "tiles_per_hidden_row": 80,
+            "row_utilization_m1_pct": 3.125,
+            "row_utilization_m32_pct": 100.0,
+            "weight_traffic_reduction_x": 28.0,
+            "gate0_split_kv_cos": 1.0,
+            "gate0_split_kv_max_abs_err": 1.517e-07,
+            "uniform_cb_reserve_tiles": 1
+          }
+        },
+        {
+          "id": "B",
+          "heading": "Static On-Chip SRAM Pinning Across P150A L1, MI50 LDS, and TPU v6e VMEM",
+          "metrics": {
+            "lingsante_p150a_l1_mib_per_card": 100.88,
+            "medgemma2_p150a_l1_mib_per_card": 114.51,
+            "p150a_l1_capacity_mib_per_card": 180.0,
+            "medgemma2_v6e8_all25_rings_vmem_mib": 25.0,
+            "medgemma2_e4b_v6e1_rings_vmem_mib": 20.0,
+            "tpu_v6e_scoped_vmem_cap_mib": 116.0,
+            "mi50_lds_kib": 43.0
+          }
+        }
+      ]
+    },
+    {
+      "plate_id": 2,
+      "filename": "plate_02_gse178833_arm_a_arm_b_cvar96.svg",
+      "monograph_page": 2,
+      "viewbox": "0 0 1200 760",
+      "palette": {
+        "background": "#F8FAFC",
+        "arm_a_blue": "#1D6FA5",
+        "arm_b_emerald": "#1C8C73",
+        "tail_amber": "#B86B19",
+        "text_ink": "#1E293B"
+      },
+      "title": "GSE178833 Human Anterior Uveitis 12,304-Cell MC32 Perturbation Consensus",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE178833",
+        "https://elifesciences.org/articles/67396",
+        "https://huggingface.co/google/cellgemma-e4b",
+        "https://huggingface.co/arcinstitute/SE-600M"
+      ],
+      "panels": [
+        {
+          "id": "A",
+          "heading": "Arm A: Continuous Anti-TNF vs Low-Dose Methotrexate Exit Across HLA-B27 Strata",
+          "metrics": {
+            "total_cells": 12304,
+            "hla_b27_pos_cells": 9268,
+            "cdc_log2fc": 1.348,
+            "pdc_log2fc": 3.604,
+            "tnf_plus_mtx_cvar96": 0.8207,
+            "tnf_alone_cvar96": 0.7421,
+            "arm_a_retention_pct": 90.43
+          },
+          "cell_subsets": [
+            "cDC_DC3",
+            "pDC",
+            "CD4_T",
+            "CD8_T",
+            "Mono_TI"
+          ],
+          "hla_strata": [
+            "HLA_B27_pos",
+            "HLA_B27_neg"
+          ],
+          "distributional_metrics": [
+            "MC32_CVaR96",
+            "Wasserstein_W1",
+            "KS_D",
+            "Jaccard_J4",
+            "Excess_Kurtosis"
+          ]
+        },
+        {
+          "id": "B",
+          "heading": "Arm B: Dexamethasone vs Selective JAK1 vs Dual IL-17A+F vs IL-17A Alone",
+          "locked_tahoe_calibration_cvar96": {
+            "panobinostat_p150a": 0.1682,
+            "trametinib_p150a": 0.0667,
+            "tofacitinib_p150a": 0.0595,
+            "dexamethasone_p150a": 0.0565,
+            "calcitriol_p150a": 0.053,
+            "menadione_p150a": 0.0483,
+            "methotrexate_p150a": 0.0406
+          },
+          "locked_k562_ko_anchors": [
+            "MYC",
+            "TNF",
+            "JAK1",
+            "TYK2",
+            "STAT3",
+            "IL4R",
+            "ERAP1",
+            "IL23R",
+            "IL17A",
+            "IL17F"
+          ],
+          "locked_20_of_20_triad_summary": {
+            "w4_wall_seconds": 19371.5,
+            "p150a_vs_mi50_mean_r": 0.98336,
+            "p150a_vs_mi50_mean_j4": 0.828,
+            "p150a_vs_tpu_v6e1_mean_r": 0.9814,
+            "p150a_vs_tpu_v6e1_mean_j4": 0.8053,
+            "mi50_vs_tpu_v6e1_mean_r": 0.98171,
+            "mi50_vs_tpu_v6e1_mean_j4": 0.8063
+          }
+        }
+      ]
+    },
+    {
+      "plate_id": 3,
+      "filename": "plate_03_hlut4_sqnr_kld_pareto.svg",
+      "monograph_page": 3,
+      "viewbox": "0 0 1200 760",
+      "palette": {
+        "background": "#F8FAFC",
+        "hlut4_teal": "#16857A",
+        "rtn_coral": "#B84A39",
+        "bf16_indigo": "#35499E",
+        "text_ink": "#1E293B"
+      },
+      "title": "FP64 Cholesky WHT128-HLUT4 Distortion Pareto and Zero-Padding Block Layout",
+      "sources": [
+        "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL",
+        "https://huggingface.co/google/medgemma-2-26b-a4b-it",
+        "https://huggingface.co/google/medgemma-2-e4b-it"
+      ],
+      "panels": [
+        {
+          "id": "A",
+          "heading": "LingSante-3.1-air-VL (61,440 Routed Matrices = 943,718,400 WHT128 Blocks)",
+          "metrics": {
+            "bf16_total_gib": 232.552,
+            "hlut4_routed_gib": 58.0115,
+            "bf16_untouched_spine_gib": 7.552,
+            "hlut4_total_gib": 65.5635,
+            "sqnr_wht128_hlut4_db": 18.78,
+            "sqnr_int4_rtn_db": 9.88,
+            "sqnr_gain_db": 8.89,
+            "tpu_v6e8_all_hbm_oracle_gib": 250.0,
+            "disjoint_kld_probes": 64
+          }
+        },
+        {
+          "id": "B",
+          "heading": "MedGemma 2 26B-A4B MoE (3840 Experts, 704->768 Zero-Pad) and E4B Unsplit Packs + Remote LiteRT",
+          "metrics": {
+            "medgemma2_26b_bf16_gib": 49.18,
+            "medgemma2_26b_hlut4_ckpt_gib": 16.8283,
+            "medgemma2_26b_hlut4_experts_gib": 11.2999,
+            "medgemma2_e4b_bf16_gib": 14.92,
+            "medgemma2_e4b_litert_int4_bytes": 4692606976,
+            "medgemma2_e4b_litert_bf16_bytes": 6095038704
+          }
+        }
+      ]
+    },
+    {
+      "plate_id": 4,
+      "filename": "plate_04_dsh3081_gate_gui_kvblk_timeline.svg",
+      "monograph_page": 4,
+      "viewbox": "0 0 1200 760",
+      "palette": {
+        "background": "#F8FAFC",
+        "harness_navy": "#14253E",
+        "kvblk_cyan": "#1A7F96",
+        "scrub_green": "#1E7D52",
+        "text_ink": "#1E293B"
+      },
+      "title": "Live :3081 DeepSeek Harness 6-Turn Multimodal GATE-GUI and MG2KVBLK Hot-Swap",
+      "panels": [
+        {
+          "id": "A",
+          "heading": "Unbroken Session Trajectory Across :8058, :8059, :8056, :8057, and :8054",
+          "invariants": {
+            "prefill_chunk_tokens": 2048,
+            "compactions": 0,
+            "gemma4_vit_patch_px": 16,
+            "gemma4_vit_pool_kernel": "3x3_spatial_280_to_1120_tokens",
+            "lingsante_mrope_sections": [
+              8,
+              12,
+              12
+            ],
+            "kvblk_slot_tokens": 2048,
+            "kvblk_magic": "MG2KVBLK",
+            "kvblk_crc32c_sse42": true,
+            "hotswap_ready_target_max_s": 25.0,
+            "hotswap_boundary_min_cos": 0.9999997,
+            "zip_archive_uid": 0,
+            "zip_archive_gid": 0,
+            "zip_extra_field_bytes": 0
+          }
+        },
+        {
+          "id": "B",
+          "heading": "Station U5 Upstream License Preservation and Zero-PII Verification",
+          "tracks": [
+            {
+              "suite": "LingSante-3.1-air-VL-WHT128-HLUT4",
+              "hf_license_tag": "apache-2.0",
+              "notice_attribution": "InclusionAI_MIT_plus_bespoke_ontology"
+            },
+            {
+              "suite": "MedGemma-2-26B-A4B-IT-WHT128-HLUT4_and_E4B-IT",
+              "hf_license_tag": "health-ai-developer-foundations",
+              "code_repo_license": "Apache-2.0"
+            },
+            {
+              "suite": "Arc_STATE_Engines_and_GSE178833_Receipts",
+              "weight_redistribution": "none",
+              "code_repo_license": "Apache-2.0"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
