@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "MedGemma 2 Bare-Metal Pure-C++17/C++20 Engine (3x MI50 TP=3 + 2x Blackhole P150A --hifi4)"
+message: "If you use this software, please cite it using the metadata below."
+type: software
+license: Apache-2.0
+version: "2.0.0-bf16-medgemma2"
+date-released: "2026-12-03"
+repository-code: "https://github.com/bespokeontology/medgemma-mi50-p150a"
+authors:
+  - name: "bespoke ontology"
+  - name: "Google Gemini"
+keywords:
+  - medgemma-2
+  - gemma4
+  - moe
+  - ocular-immunology
+  - gfx906
+  - blackhole-p150a
+  - tt-metalium
+  - cpp17
+  - cpp20

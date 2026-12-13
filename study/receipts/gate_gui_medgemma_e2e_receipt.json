@@ -1,0 +1,392 @@
+{
+  "exec_mode": "live",
+  "feature_filter": "all",
+  "feature_matrix": {
+    "F01": {
+      "t1_passed": 0,
+      "t1_total": 0,
+      "t2_passed": 0,
+      "t2_total": 0
+    },
+    "F02": {
+      "t1_passed": 0,
+      "t1_total": 0,
+      "t2_passed": 0,
+      "t2_total": 0
+    },
+    "F03": {
+      "t1_passed": 0,
+      "t1_total": 0,
+      "t2_passed": 0,
+      "t2_total": 0
+    },
+    "F04": {
+      "t1_passed": 0,
+      "t1_total": 0,
+      "t2_passed": 0,
+      "t2_total": 0
+    },
+    "F05": {
+      "t1_passed": 0,
+      "t1_total": 0,
+      "t2_passed": 0,
+      "t2_total": 0
+    },
+    "F06": {
+      "t1_passed": 0,
+      "t1_total": 0,
+      "t2_passed": 0,
+      "t2_total": 0
+    },
+    "F07": {
+      "t1_passed": 0,
+      "t1_total": 0,
+      "t2_passed": 0,
+      "t2_total": 0
+    },
+    "F08": {
+      "t1_passed": 0,
+      "t1_total": 0,
+      "t2_passed": 0,
+      "t2_total": 0
+    },
+    "F09": {
+      "t1_passed": 7,
+      "t1_total": 7,
+      "t2_passed": 7,
+      "t2_total": 7
+    },
+    "F10": {
+      "t1_passed": 1,
+      "t1_total": 1,
+      "t2_passed": 0,
+      "t2_total": 0
+    },
+    "F11": {
+      "t1_passed": 0,
+      "t1_total": 0,
+      "t2_passed": 0,
+      "t2_total": 0
+    },
+    "F12": {
+      "t1_passed": 0,
+      "t1_total": 0,
+      "t2_passed": 0,
+      "t2_total": 0
+    },
+    "F13": {
+      "t1_passed": 0,
+      "t1_total": 0,
+      "t2_passed": 0,
+      "t2_total": 0
+    },
+    "F14": {
+      "t1_passed": 0,
+      "t1_total": 0,
+      "t2_passed": 0,
+      "t2_total": 0
+    }
+  },
+  "milestone_filter": "M5",
+  "results": [
+    {
+      "duration_ms": 2213.878626,
+      "evidence": "make: Entering directory './medgemma'\n[audit-gfx906] Dumping gfx906 ISA for mi50/mg_kernels.hip...\n/opt/rocm/bin/hipcc --gcc-install-dir=/usr/lib/gcc/x86_64-linux-gnu/11 -fPIC -std=c++17 -O3 --offload-arch=gfx906 -fno-gpu-rdc -Wall -Wextra -Werror -Wno-unused-command-line-argument -ffile-prefix-map=./medgemma=. -fmacro-prefix-map=./medgemma=. -Isrc -Imi50 -S --cuda-device-only mi50/mg_kernels.hip -o build/mg_kernels_gfx906.s\n[audit-gfx906] kernels=52 nonzero_scratch=0 spills=0 hw_trig=0 slc=0 fdot2=4 py_files=0\n[audit-gfx906] PASS (100% zero-scratch, 0 spills, 0 trig, 0 slc, v_dot2_f32_f16 active, 0 .py files)\nmake: Leaving directory './medgemma'\n",
+      "exec_mode": "OFFLINE",
+      "exit_code": 0,
+      "feature": "F09",
+      "http_status": 0,
+      "id": "T1-F09-01",
+      "message": "medgemma2_fe + p150 worker + audit-gfx906 PASS",
+      "milestone": "M5",
+      "status": "PASS",
+      "tier": 1
+    },
+    {
+      "duration_ms": 0.515083,
+      "evidence": "{\"mode\":\"mi50\",\"models\":[\"google/medgemma-2-26b-a4b-it\",\"medgemma-2-26b-a4b-bf16\",\"google/medgemma-2-e4b-it\",\"medgemma-2-e4b-bf16\"],\"port\":8059,\"precision\":\"bf16\",\"service\":\"medgemma2_fe\",\"status\":\"ok\"}",
+      "exec_mode": "LIVE",
+      "exit_code": 0,
+      "feature": "F09",
+      "http_status": 200,
+      "id": "T1-F09-02",
+      "message": ":8059 /health (bf16) and /v1/models OK",
+      "milestone": "M5",
+      "status": "PASS",
+      "tier": 1
+    },
+    {
+      "duration_ms": 4804.460626,
+      "evidence": "frames=167 bytes=735 words=101 alpha=0.77 well=0.95 ent=4.62 uniq=0.85 rep4=1 anchors=5/2 off=0",
+      "exec_mode": "LIVE",
+      "exit_code": 0,
+      "feature": "F09",
+      "http_status": 200,
+      "id": "T1-F09-03",
+      "message": ":8059 MedGemma-2-26B-A4B SSE coherent",
+      "milestone": "M5",
+      "status": "PASS",
+      "tier": 1
+    },
+    {
+      "duration_ms": 16337.35285,
+      "evidence": "pt=555 ct=128 bytes=565 words=86 alpha=0.74 well=0.90 ent=4.47 uniq=0.79 rep4=1 anchors=5/1 off=0",
+      "exec_mode": "LIVE",
+      "exit_code": 0,
+      "feature": "F09",
+      "http_status": 200,
+      "id": "T1-F09-04",
+      "message": ":8059 Gemma4VisionModel >=280-tok multimodal coherent",
+      "milestone": "M5",
+      "status": "PASS",
+      "tier": 1
+    },
+    {
+      "duration_ms": 46634.75688,
+      "evidence": "pt=5378 ct=128 bytes=506 words=63 alpha=0.76 well=0.92 ent=4.84 uniq=0.81 rep4=1 anchors=5/2 off=0",
+      "exec_mode": "LIVE",
+      "exit_code": 0,
+      "feature": "F09",
+      "http_status": 200,
+      "id": "T1-F09-06",
+      "message": ":8059 26B >=2048-tok sliding-window wrap coherent",
+      "milestone": "M5",
+      "status": "PASS",
+      "tier": 1
+    },
+    {
+      "duration_ms": 9701.317228,
+      "evidence": "pt=30 ct=128 bytes=474 words=68 alpha=0.72 well=0.85 ent=4.48 uniq=0.68 rep4=2 anchors=5/1 off=0",
+      "exec_mode": "LIVE",
+      "exit_code": 0,
+      "feature": "F09",
+      "http_status": 200,
+      "id": "T1-F09-05",
+      "message": ":8059 google/medgemma-2-e4b-it BF16 coherent",
+      "milestone": "M5",
+      "status": "PASS",
+      "tier": 1
+    },
+    {
+      "duration_ms": 12464.1709,
+      "evidence": "pt=3287 ct=128 bytes=417 words=58 alpha=0.68 well=0.86 ent=4.79 uniq=0.76 rep4=1 anchors=6/2 off=0",
+      "exec_mode": "LIVE",
+      "exit_code": 0,
+      "feature": "F09",
+      "http_status": 200,
+      "id": "T1-F09-07",
+      "message": ":8059 E4B PLE + shared-KV + ViT >=1200-tok coherent",
+      "milestone": "M5",
+      "status": "PASS",
+      "tier": 1
+    },
+    {
+      "duration_ms": 0.244152,
+      "evidence": "medgemma-bf16",
+      "exec_mode": "OFFLINE",
+      "exit_code": 0,
+      "feature": "F10",
+      "http_status": 0,
+      "id": "T1-F10-03",
+      "message": "medgemma provider registered in settings.yaml",
+      "milestone": "M5",
+      "status": "PASS",
+      "tier": 1
+    },
+    {
+      "duration_ms": 32.348104,
+      "evidence": "[medgemma2_fe] error: invalid --port value (must be in [1, 65535])\n",
+      "exec_mode": "OFFLINE",
+      "exit_code": 1,
+      "feature": "F09",
+      "http_status": 0,
+      "id": "T2-F09-01",
+      "message": "medgemma2_fe rejected --port -1 cleanly",
+      "milestone": "M5",
+      "status": "PASS",
+      "tier": 2
+    },
+    {
+      "duration_ms": 3.494453,
+      "evidence": "{\"error\":{\"message\":\"Malformed JSON: JSON expected '\\\"'\",\"type\":\"invalid_request_error\"}}",
+      "exec_mode": "LIVE",
+      "exit_code": 0,
+      "feature": "F09",
+      "http_status": 400,
+      "id": "T2-F09-02",
+      "message": ":8059 rejected malformed JSON with 400",
+      "milestone": "M5",
+      "status": "PASS",
+      "tier": 2
+    },
+    {
+      "duration_ms": 0.308831,
+      "evidence": "{\"error\":{\"message\":\"Failed processing image[0]: unsupported or corrupt image bytes (expected PNG or PPM P5/P6)\",\"type\":\"invalid_request_error\"}}",
+      "exec_mode": "LIVE",
+      "exit_code": 0,
+      "feature": "F09",
+      "http_status": 400,
+      "id": "T2-F09-03",
+      "message": ":8059 rejected corrupt PNG with 400 and survived",
+      "milestone": "M5",
+      "status": "PASS",
+      "tier": 2
+    },
+    {
+      "duration_ms": 0.207564,
+      "evidence": "{\"error\":{\"message\":\"Unknown model: nonexistent-medgemma-999b\",\"type\":\"model_not_found\"}}",
+      "exec_mode": "LIVE",
+      "exit_code": 0,
+      "feature": "F09",
+      "http_status": 404,
+      "id": "T2-F09-04",
+      "message": ":8059 rejected unknown model and survived",
+      "milestone": "M5",
+      "status": "PASS",
+      "tier": 2
+    },
+    {
+      "duration_ms": 58471.67796,
+      "evidence": "health=200",
+      "exec_mode": "LIVE",
+      "exit_code": 0,
+      "feature": "F09",
+      "http_status": 200,
+      "id": "T2-F09-05",
+      "message": ":8059 survived premature client TCP close cleanly",
+      "milestone": "M5",
+      "status": "PASS",
+      "tier": 2
+    },
+    {
+      "duration_ms": 0.969814,
+      "evidence": "400+400->200",
+      "exec_mode": "LIVE",
+      "exit_code": 0,
+      "feature": "F09",
+      "http_status": 400,
+      "id": "T2-F09-06",
+      "message": ":8059 rejected missing and 64B corrupt .kvblk with HTTP 400",
+      "milestone": "M5",
+      "status": "PASS",
+      "tier": 2
+    },
+    {
+      "duration_ms": 2999.558354,
+      "evidence": "bytes=420044872",
+      "exec_mode": "LIVE",
+      "exit_code": 0,
+      "feature": "F09",
+      "http_status": 400,
+      "id": "T2-F09-07",
+      "message": ":8059 rejected 1-bit tampered MG2KVBLK with HTTP 400",
+      "milestone": "M5",
+      "status": "PASS",
+      "tier": 2
+    },
+    {
+      "duration_ms": 11281.78643,
+      "evidence": "text=14 mm=545",
+      "exec_mode": "LIVE",
+      "exit_code": 0,
+      "feature": "F09",
+      "http_status": 200,
+      "id": "T3-09",
+      "message": "Gemma4VisionModel >=280 vision tokens confirmed",
+      "milestone": "M5",
+      "status": "PASS",
+      "tier": 3
+    },
+    {
+      "duration_ms": 0.619686,
+      "evidence": "medgemma-2-26b-a4b-bf16",
+      "exec_mode": "LIVE",
+      "exit_code": 0,
+      "feature": "F09",
+      "http_status": 200,
+      "id": "T3-10",
+      "message": "settings.yaml model ID matches :8059 /v1/models",
+      "milestone": "M5",
+      "status": "PASS",
+      "tier": 3
+    },
+    {
+      "duration_ms": 18542.29888,
+      "evidence": "200x3 bytes=612 words=86 alpha=0.78 well=0.88 ent=4.58 uniq=0.83 rep4=1 anchors=3/1 off=0",
+      "exec_mode": "LIVE",
+      "exit_code": 0,
+      "feature": "F09",
+      "http_status": 200,
+      "id": "T3-12",
+      "message": ":8056 + :8057 -> :8059 MedGemma 2 consensus coherent",
+      "milestone": "M5",
+      "status": "PASS",
+      "tier": 3
+    },
+    {
+      "duration_ms": 7046.165413,
+      "evidence": "restored_kv=58 bytes=557 words=81 alpha=0.77 well=0.91 ent=4.70 uniq=0.81 rep4=1 anchors=5/2 off=0",
+      "exec_mode": "LIVE",
+      "exit_code": 0,
+      "feature": "F09",
+      "http_status": 200,
+      "id": "T3-17",
+      "message": ":8059 MG2KVBLK save/reset/load + coherent continuation OK",
+      "milestone": "M5",
+      "status": "PASS",
+      "tier": 3
+    },
+    {
+      "duration_ms": 15641.17016,
+      "evidence": "pt=628 bytes=479 words=69 alpha=0.74 well=0.90 ent=4.66 uniq=0.80 rep4=1 anchors=4/1 off=0",
+      "exec_mode": "LIVE",
+      "exit_code": 0,
+      "feature": "F09",
+      "http_status": 200,
+      "id": "T3-18",
+      "message": ":8059 E4B ViT + tools + PLE coherent",
+      "milestone": "M5",
+      "status": "PASS",
+      "tier": 3
+    }
+  ],
+  "root_dir": "/data/uveitis-triad-20261203",
+  "schema_version": "uveitis-triad-e2e-v1",
+  "summary": {
+    "failed": 0,
+    "passed": 20,
+    "skipped_mode": 0,
+    "skipped_offline": 0,
+    "skipped_precondition": 0,
+    "total_selected": 20,
+    "wall_ms": 206177.6983
+  },
+  "tier_counts": {
+    "t1": {
+      "failed": 0,
+      "passed": 8,
+      "skipped": 0,
+      "total": 8
+    },
+    "t2": {
+      "failed": 0,
+      "passed": 7,
+      "skipped": 0,
+      "total": 7
+    },
+    "t3": {
+      "failed": 0,
+      "passed": 5,
+      "skipped": 0,
+      "total": 5
+    },
+    "t4": {
+      "failed": 0,
+      "passed": 0,
+      "skipped": 0,
+      "total": 0
+    }
+  },
+  "tier_filter": "all",
+  "timestamp_utc": "2026-12-04T05:04:05Z"
+}
