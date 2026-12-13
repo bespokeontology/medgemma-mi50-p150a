@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760">
+  <rect x="0" y="0" width="1200" height="760" fill="#F8FAFC"/>
+  <rect x="0" y="0" width="1200" height="84" fill="#12213D"/>
+  <rect x="0" y="84" width="1200" height="6" fill="#1E7D52"/>
+  <text x="32" y="38" fill="#FFFFFF" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="22" font-weight="700">Plate 4: Live :3081 DeepSeek Harness 6-Turn Multimodal GATE-GUI and MG2KVBLK Hot-Swap</text>
+  <text x="32" y="66" fill="#CBD5E1" font-family="DejaVu Sans Mono, monospace" font-size="13">QMS-UVEITIS-TRIAD-OPS-001 | Monograph Page 4 | Pure-Vector SVG (0 Raster Embeds)</text>
+  <rect x="32" y="116" width="552" height="586" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="32" y="116" width="552" height="48" rx="8" fill="#EFF6FF"/>
+  <text x="50" y="136" fill="#1E293B" font-family="DejaVu Sans, sans-serif" font-size="12.5" font-weight="700">Panel A: Unbroken Session Trajectory Across :8058, :8059,</text>
+  <text x="50" y="154" fill="#1E293B" font-family="DejaVu Sans, sans-serif" font-size="12.5" font-weight="700">:8056, :8057, and :8054</text>
+  <rect x="50" y="188" width="516" height="30" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="50" y="188" width="328" height="30" rx="4" fill="#E0F2FE"/>
+  <text x="60" y="208" fill="#0F172A" font-family="DejaVu Sans Mono, monospace" font-size="11.2">compactions = 0</text>
+  <rect x="50" y="228" width="516" height="30" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="50" y="228" width="381" height="30" rx="4" fill="#E0F2FE"/>
+  <text x="60" y="248" fill="#0F172A" font-family="DejaVu Sans Mono, monospace" font-size="11.2">gemma4_vit_patch_px = 16</text>
+  <rect x="50" y="268" width="516" height="30" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="50" y="268" width="194" height="30" rx="4" fill="#E0F2FE"/>
+  <text x="60" y="288" fill="#0F172A" font-family="DejaVu Sans Mono, monospace" font-size="11.2">gemma4_vit_pool_kernel = 3x3_spatial_280_to_1120_tokens</text>
+  <rect x="50" y="308" width="516" height="30" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="50" y="308" width="247" height="30" rx="4" fill="#E0F2FE"/>
+  <text x="60" y="328" fill="#0F172A" font-family="DejaVu Sans Mono, monospace" font-size="11.2">hotswap_boundary_min_cos = 0.9999997</text>
+  <rect x="50" y="348" width="516" height="30" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="50" y="348" width="300" height="30" rx="4" fill="#E0F2FE"/>
+  <text x="60" y="368" fill="#0F172A" font-family="DejaVu Sans Mono, monospace" font-size="11.2">hotswap_ready_target_max_s = 25</text>
+  <rect x="50" y="388" width="516" height="30" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="50" y="388" width="353" height="30" rx="4" fill="#E0F2FE"/>
+  <text x="60" y="408" fill="#0F172A" font-family="DejaVu Sans Mono, monospace" font-size="11.2">kvblk_crc32c_sse42 = true</text>
+  <rect x="50" y="428" width="516" height="30" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="50" y="428" width="406" height="30" rx="4" fill="#E0F2FE"/>
+  <text x="60" y="448" fill="#0F172A" font-family="DejaVu Sans Mono, monospace" font-size="11.2">kvblk_magic = MG2KVBLK</text>
+  <rect x="50" y="468" width="516" height="30" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="50" y="468" width="219" height="30" rx="4" fill="#E0F2FE"/>
+  <text x="60" y="488" fill="#0F172A" font-family="DejaVu Sans Mono, monospace" font-size="11.2">kvblk_slot_tokens = 2048</text>
+  <rect x="50" y="508" width="516" height="30" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="50" y="508" width="272" height="30" rx="4" fill="#E0F2FE"/>
+  <text x="60" y="528" fill="#0F172A" font-family="DejaVu Sans Mono, monospace" font-size="11.2">lingsante_mrope_sections = [8,12,12]</text>
+  <rect x="50" y="548" width="516" height="30" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="50" y="548" width="325" height="30" rx="4" fill="#E0F2FE"/>
+  <text x="60" y="568" fill="#0F172A" font-family="DejaVu Sans Mono, monospace" font-size="11.2">prefill_chunk_tokens = 2048</text>
+  <rect x="50" y="588" width="516" height="30" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="50" y="588" width="378" height="30" rx="4" fill="#E0F2FE"/>
+  <text x="60" y="608" fill="#0F172A" font-family="DejaVu Sans Mono, monospace" font-size="11.2">zip_archive_gid = 0</text>
+  <rect x="50" y="628" width="516" height="30" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="50" y="628" width="191" height="30" rx="4" fill="#E0F2FE"/>
+  <text x="60" y="648" fill="#0F172A" font-family="DejaVu Sans Mono, monospace" font-size="11.2">zip_archive_uid = 0</text>
+  <rect x="616" y="116" width="552" height="586" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="616" y="116" width="552" height="48" rx="8" fill="#EFF6FF"/>
+  <text x="634" y="136" fill="#1E293B" font-family="DejaVu Sans, sans-serif" font-size="12.5" font-weight="700">Panel B: Station U5 Upstream License Preservation and</text>
+  <text x="634" y="154" fill="#1E293B" font-family="DejaVu Sans, sans-serif" font-size="12.5" font-weight="700">Zero-PII Verification</text>
+  <rect x="634" y="188" width="516" height="30" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="634" y="188" width="328" height="30" rx="4" fill="#ECFDF5"/>
+  <text x="644" y="208" fill="#0F172A" font-family="DejaVu Sans Mono, monospace" font-size="11.2">LingSante-3.1-air-VL-WHT128-HLUT4</text>
+  <rect x="634" y="228" width="516" height="30" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="634" y="228" width="381" height="30" rx="4" fill="#ECFDF5"/>
+  <text x="644" y="248" fill="#0F172A" font-family="DejaVu Sans Mono, monospace" font-size="11.2">  hf_license_tag = apache-2.0</text>
+  <rect x="634" y="268" width="516" height="30" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="634" y="268" width="194" height="30" rx="4" fill="#ECFDF5"/>
+  <text x="644" y="288" fill="#0F172A" font-family="DejaVu Sans Mono, monospace" font-size="11.2">  notice_attribution = InclusionAI_MIT_plus_bespoke_ontology</text>
+  <rect x="634" y="308" width="516" height="30" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="634" y="308" width="247" height="30" rx="4" fill="#ECFDF5"/>
+  <text x="644" y="328" fill="#0F172A" font-family="DejaVu Sans Mono, monospace" font-size="11.2">MedGemma-2-26B-A4B-IT-WHT128-HLUT4_and_E4B-IT</text>
+  <rect x="634" y="348" width="516" height="30" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="634" y="348" width="300" height="30" rx="4" fill="#ECFDF5"/>
+  <text x="644" y="368" fill="#0F172A" font-family="DejaVu Sans Mono, monospace" font-size="11.2">  code_repo_license = Apache-2.0</text>
+  <rect x="634" y="388" width="516" height="30" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="634" y="388" width="353" height="30" rx="4" fill="#ECFDF5"/>
+  <text x="644" y="408" fill="#0F172A" font-family="DejaVu Sans Mono, monospace" font-size="11.2">  hf_license_tag = health-ai-developer-foundations</text>
+  <rect x="634" y="428" width="516" height="30" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="634" y="428" width="406" height="30" rx="4" fill="#ECFDF5"/>
+  <text x="644" y="448" fill="#0F172A" font-family="DejaVu Sans Mono, monospace" font-size="11.2">Arc_STATE_Engines_and_GSE178833_Receipts</text>
+  <rect x="634" y="468" width="516" height="30" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="634" y="468" width="219" height="30" rx="4" fill="#ECFDF5"/>
+  <text x="644" y="488" fill="#0F172A" font-family="DejaVu Sans Mono, monospace" font-size="11.2">  code_repo_license = Apache-2.0</text>
+  <rect x="634" y="508" width="516" height="30" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="634" y="508" width="272" height="30" rx="4" fill="#ECFDF5"/>
+  <text x="644" y="528" fill="#0F172A" font-family="DejaVu Sans Mono, monospace" font-size="11.2">  weight_redistribution = none</text>
+  <text x="32" y="734" fill="#475569" font-family="DejaVu Sans, sans-serif" font-size="12">bespoke ontology (the kitchen) | Apache-2.0 | Zero-PII | plate_04_dsh3081_gate_gui_kvblk_timeline.svg</text>
+</svg>

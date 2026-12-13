@@ -1,0 +1,20 @@
+{
+  "aer_total": 0,
+  "compactions": 0,
+  "dspark_mtp": true,
+  "edac_ue": 0,
+  "max_tokens": 65536,
+  "model": "ERNIE-5.5-Flash-Preview-WHT128-HLUT4",
+  "pressure_tokens": 67952,
+  "reasoning_bytes": 25213,
+  "reasoning_effort": "high",
+  "schema": "phase1_cot_study_a_ernie_v1",
+  "session_id": "session-83123878-9c2c-4132-ae4c-1150832ad28f",
+  "text_bytes": 0,
+  "tool_calls_count": 30,
+  "tool_results_count": 30,
+  "valid_tool_json": 30,
+  "wall_ms": 417135,
+  "zip_bytes": 5541480,
+  "zip_file": "dsh-session-83123878-9c2c-4132-ae4c-1150832ad28f-ernie55-study-a-sanitized.zip"
+}
